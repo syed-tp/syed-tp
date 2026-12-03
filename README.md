@@ -26,30 +26,17 @@ I care about the parts of engineering that make software dependable after it shi
 ## Technology
 
 <p align="center">
-  <img src="assets/icons/Python-Dark.svg" alt="Python" title="Python" width="36" height="36" />
-  <img src="assets/icons/Django.svg" alt="Django" title="Django" width="36" height="36" />
-  <img src="assets/icons/PostgreSQL-Dark.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />
-  <img src="assets/icons/Redis-Dark.svg" alt="Redis" title="Redis" width="36" height="36" />
-  <img src="assets/icons/Flutter-Dark.svg" alt="Flutter" title="Flutter" width="36" height="36" />
-  <img src="assets/icons/Kotlin-Dark.svg" alt="Kotlin" title="Kotlin" width="36" height="36" />
-  <img src="assets/icons/Swift.svg" alt="Swift" title="Swift" width="36" height="36" />
-  <img src="assets/icons/AWS-Dark.svg" alt="AWS" title="AWS" width="36" height="36" />
-  <img src="assets/icons/Git.svg" alt="Git" title="Git" width="36" height="36" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,flutter,kotlin,swift,aws,git&theme=dark" alt="Python, Django, PostgreSQL, Redis, Flutter, Kotlin, Swift, AWS, Git" />
 </p>
-
-
-| | Stack |
-| :--- | :--- |
-| **Backend** | Python · Django · Django REST Framework · Celery |
-| **Data** | PostgreSQL · MySQL · Redis |
-| **Mobile & SDKs** | Flutter · Dart · Kotlin · Swift · React Native |
-| **Infrastructure** | AWS · GitHub Actions · Git |
-| **AI & Media** | LangChain · Whisper · FFmpeg |
 
 ## Development activity
 
 <p align="center">
-  <img src="assets/github-stats.svg" alt="GitHub activity statistics" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=syed-tp&theme=github_dark" alt="Contribution activity" width="98%" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=syed-tp&theme=github_dark" alt="GitHub statistics" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=syed-tp&theme=github_dark" alt="Top repository languages" width="49%" />
 </p>
 
 ## The commit village
