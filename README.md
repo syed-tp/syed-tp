@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=200&amp;text=Syed%20Ibrahim&amp;fontSize=60&amp;color=0:2563eb,100:7c3aed&amp;stroke=7c3aed&amp;desc=Software%20Engineer&amp;descSize=18&amp;descAlignY=75&amp;fontAlignY=45&amp;fontColor=f1f5f9&amp;strokeWidth=0" alt="Syed Ibrahim — Software Engineer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&amp;height=200&amp;text=Syed%20Ibrahim&amp;fontSize=60&amp;color=0:2563eb,100:7c3aed&amp;desc=Software%20Engineer&amp;descSize=18&amp;descAlignY=75&amp;fontAlignY=45&amp;fontColor=f1f5f9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&amp;height=200&amp;text=Syed%20Ibrahim&amp;fontSize=60&amp;color=0:2563eb,100:7c3aed&amp;desc=Software%20Engineer&amp;descSize=18&amp;descAlignY=75&amp;fontAlignY=45&amp;fontColor=172033" />
+    <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=200&amp;text=Syed%20Ibrahim&amp;fontSize=60&amp;color=0:2563eb,100:7c3aed&amp;desc=Software%20Engineer&amp;descSize=18&amp;descAlignY=75&amp;fontAlignY=45&amp;fontColor=172033" alt="Syed Ibrahim — Software Engineer" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
