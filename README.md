@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/venom-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/venom-light.svg" />
-    <img src="assets/venom-light.svg" alt="Syed Ibrahim — Software Engineer" width="100%" />
-  </picture>
+  <img src="assets/venom-banner.svg" alt="Syed Ibrahim — Software Engineer" width="100%" />
 </p>
 
 <p align="center">
