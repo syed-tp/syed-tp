@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg?v=3" alt="Syed Ibrahim — Software Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=200&amp;text=Syed%20Ibrahim&amp;fontSize=60&amp;color=0:2563eb,100:7c3aed&amp;stroke=7c3aed&amp;desc=Software%20Engineer&amp;descSize=18&amp;descAlignY=75&amp;fontAlignY=45" alt="Syed Ibrahim — Software Engineer" width="100%" />
 </p>
 
 <p align="center">
