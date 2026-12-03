@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg" alt="Syed Ibrahim — Software Engineer, Backend and Platform Engineering" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=240&amp;text=Syed%20Ibrahim&amp;fontSize=65&amp;color=0:2563eb,100:7c3aed&amp;stroke=7c3aed&amp;fontColor=94a3b8&amp;desc=Backend%20%26%20Platform%20Engineering&amp;descSize=18&amp;descAlignY=75&amp;fontAlignY=48&amp;animation=fadeIn" alt="Syed Ibrahim — Software Engineer, Backend and Platform Engineering" width="100%" />
 </p>
 
 <p align="center">
