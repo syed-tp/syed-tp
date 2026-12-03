@@ -1,0 +1,27 @@
+name: Profile statistics
+on:
+  schedule:
+    - cron: "35 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public GitHub statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/profile_stats.py
+      - name: Commit statistics
+        run: |
+          git add assets/github-stats.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile statistics"
+          git pull --rebase
+          git push
