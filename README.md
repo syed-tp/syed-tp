@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg" alt="Syed Ibrahim — Software Engineer" width="100%" />
+  <img src="assets/profile-header.svg?v=3" alt="Syed Ibrahim — Software Engineer" width="100%" />
 </p>
 
 <p align="center">
