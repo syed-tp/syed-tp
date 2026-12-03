@@ -33,6 +33,12 @@ I care about the parts of engineering that make software dependable after it shi
 | **Infrastructure** | AWS · GitHub Actions · Git |
 | **AI & Media** | LangChain · Whisper · FFmpeg |
 
+## Development activity
+
+<p align="center">
+  <img src="assets/github-stats.svg" alt="GitHub activity statistics" width="100%" />
+</p>
+
 ## The commit village
 
 A small world built from public GitHub commits, regenerated every day.
