@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg" alt="Syed Ibrahim — Software Engineer, Backend and Platform Engineering" width="100%" />
+  <img src="assets/profile-header.svg" alt="Syed Ibrahim — Software Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -24,6 +24,19 @@ I care about the parts of engineering that make software dependable after it shi
 | **Applied AI** | LLM workflows, retrieval, semantic analysis and automation |
 
 ## Technology
+
+<p align="center">
+  <img src="assets/icons/Python-Dark.svg" alt="Python" title="Python" width="36" height="36" />
+  <img src="assets/icons/Django.svg" alt="Django" title="Django" width="36" height="36" />
+  <img src="assets/icons/PostgreSQL-Dark.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />
+  <img src="assets/icons/Redis-Dark.svg" alt="Redis" title="Redis" width="36" height="36" />
+  <img src="assets/icons/Flutter-Dark.svg" alt="Flutter" title="Flutter" width="36" height="36" />
+  <img src="assets/icons/Kotlin-Dark.svg" alt="Kotlin" title="Kotlin" width="36" height="36" />
+  <img src="assets/icons/Swift.svg" alt="Swift" title="Swift" width="36" height="36" />
+  <img src="assets/icons/AWS-Dark.svg" alt="AWS" title="AWS" width="36" height="36" />
+  <img src="assets/icons/Git.svg" alt="Git" title="Git" width="36" height="36" />
+</p>
+
 
 | | Stack |
 | :--- | :--- |
